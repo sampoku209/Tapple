@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tapple Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="reveal">
+    <div class="logo">🍎 Tapple Store</div>
+<div class="menu-toggle"
+id="menu-toggle">
+</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="perfume.html">Perfumes</a>
+      <a href="jewelry.html">Jewelry</a>
+      <a href="fashion.html">Fashion</a>
+      <a href="accessories.html">Accessories</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="search-bar">
+      <input type="text" id="searchBar" placeholder="Search products...">
+    </div>
+  </header>
+  <!-- Hero Section -->
+  <section class="hero reveal">
+    <h1>Welcome to Tapple Store</h1>
+    <p>Your one-stop shop for Perfumes, Jewelry, Fashion & Accessories</p>
+    <a href="#products" class="btn">Shop Now</a>
+  </section>
+  <!-- Products -->
+  <section id="products" class="reveal">
+    <h2>Featured Products</h2>
+    <div class="product-grid">
+      <div class="product reveal" data-category="perfume">
+        <img src="images/perfume.jpg" alt="Perfume">
+        <h3>Luxury Perfume</h3>
+        <p class="desc">Elegant and long-lasting fragrance.</p>
+        <div class="rating">⭐⭐⭐⭐☆</div>
+        <p class="price">Ghc50</p>
+        <a href="https://wa.me/233XXXXXXXXX" class="btn">Order</a>
+      </div>
+      <div class="product reveal" data-category="jewelry">
+        <img src="images/jewelry.jpg" alt="Jewelry">
+        <h3>Gold Necklace</h3>
+        <p class="desc">24K gold-plated with premium finish.</p>
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+        <p class="price">Ghc120</p>
+        <a href="https://wa.me/233XXXXXXXXX" class="btn">Order</a>
+      </div>
+      <div class="product reveal" data-category="fashion">
+        <img src="images/fashion.jpg" alt="Fashion">
+        <h3>Designer Outfit</h3>
+        <p class="desc">Stylish wear for any occasion.</p>
+        <div class="rating">⭐⭐⭐⭐☆</div>
+        <p class="price">Ghc80</p>
+        <a href="https://wa.me/233XXXXXXXXX" class="btn">Order</a>
+      </div>
+    </div>
+  </section>
+  <!-- Contact -->
+  <section id="contact" class="reveal">
+    <h2>Contact Us</h2>
+    <p>Get in touch for orders & inquiries:</p>
+    <ul>
+      <li>📞 WhatsApp: <a href="https://wa.me/233245861886">Chat Now</a></li>
+      <li>📧 Email: info@tapplestore.com</li>
+      <li>📍 Location: Accra, Ghana</li>
+    </ul>
+  </section>
+  <!-- Footer -->
+  <footer class="reveal">
+    <p>&copy; 2025 Tapple Store | Follow us on
+      <a href="#">Instagram</a>,
+      <a href="#">TikTok</a>,
+      <a href="#">Facebook</a>
+    </p>
+  </footer>
+  <!-- Script -->
+  <script src="script.js"></script>
+<script>
+   const menuToggle =
+document.getElementById('menu-Toggle');
+   const navLinks =
+document.getElementById('nav-links')
+menuToggle.addEventListener('click', () =>
+{
+   navLinks.classList,toggle('show');
+  ]);
+</script>
+</body>
+</html>
